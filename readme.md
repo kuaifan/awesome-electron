@@ -133,6 +133,7 @@ Made with Electron.
 - [PikaTorrent](https://github.com/G-Ray/pikatorrent) - BitTorrent client.
 - [Wave Terminal](https://github.com/wavetermdev/waveterm) - Open-source terminal with AI integration.
 - [Signal Desktop](https://github.com/signalapp/Signal-Desktop) - Companion desktop app for Signal mobile app.
+- [DooTask](https://github.com/kuaifan/dootask) - Open-source team workspace with Kanban, Gantt, encrypted chat, docs, and AI employees.
 
 ### Closed Source
 
